@@ -1,0 +1,1 @@
+{"name":"prose-course","private":true,"type":"module","scripts":{"build":"node scripts/build.js","start":"node scripts/local.js","test":"node --test scripts/course.test.js"},"engines":{"node":">=22.13"}}
