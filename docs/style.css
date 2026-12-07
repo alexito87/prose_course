@@ -7,3 +7,13 @@
 .practice textarea:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
 .practice-note, .practice-jump { font-size: .9rem; }
 .practice-note { color: #48634e; }
+
+.assignment-content { line-height: 1.65; }
+.assignment-content h3 { margin-top: 1.75rem; }
+.assignment-content h4, .assignment-content h5 { margin: 1.25rem 0 .4rem; font-size: 1rem; }
+.assignment-content ul, .assignment-content ol { padding-inline-start: 1.5rem; }
+.assignment-content li + li { margin-top: .35rem; }
+.reference-table { overflow-x: auto; }
+.reference-table table { width: 100%; min-width: 560px; border-collapse: collapse; }
+.reference-table th, .reference-table td { padding: .6rem; border: 1px solid var(--rule); text-align: left; vertical-align: top; }
+.reference-table thead th { background: #e2eadf; }
