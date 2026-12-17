@@ -1,0 +1,14 @@
+body{font-family:"Skillspace Sans",Arial,sans-serif}
+[hidden]{display:none!important}
+#units [aria-expanded=true]>div:last-child svg{transform:rotate(180deg)}
+.status{color:#16a572;font-size:20px}
+.reading{max-width:960px;margin:32px auto;background:white;padding:clamp(20px,4vw,48px);border-radius:8px;box-shadow:0 4px 20px #1927480a;scroll-margin-top:85px}
+.reading h1{font-size:clamp(24px,3vw,34px);line-height:1.25;font-weight:600;overflow-wrap:anywhere}
+.reading p{white-space:pre-wrap;line-height:1.65;margin:24px 0 8px;overflow-wrap:anywhere}
+.reading .muted{color:#717887}
+.reading a{display:block;color:#ce4545;margin:12px 0;overflow-wrap:anywhere}
+.reading nav{margin-top:42px;padding-top:20px;border-top:1px solid #eee;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.reading button{background:#f15e5e;color:white;padding:12px 20px;border-radius:8px;cursor:pointer}
+.reading :is(video,audio,iframe){display:block;width:100%;margin:24px 0}
+.reading iframe{height:75vh}
+@media(max-width:768px){.reading{margin:16px}.lesson p.truncate{white-space:normal;line-height:1.35}.lesson.bg-block{height:auto;min-height:60px;padding-block:12px}}
